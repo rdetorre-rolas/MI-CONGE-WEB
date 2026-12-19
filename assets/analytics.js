@@ -1,7 +1,7 @@
 /* Medicion de trafico de miconge.com (Google Analytics 4).
    Para activarla: pega abajo tu ID de medicion (formato G-XXXXXXXXXX). Mientras este vacio no se carga nada. */
 (function(){
-  var GA_ID = '';
+  var GA_ID = 'G-F1VLJPJ9D0';
 
   window.dataLayer = window.dataLayer || [];
   function gtag(){ window.dataLayer.push(arguments); }
